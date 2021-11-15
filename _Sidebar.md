@@ -8,7 +8,6 @@
 [Hibernate](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/Hibernate)  
 [IntelliJ IDEA](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/IntelliJ-IDEA)  
 [PostgreSQL](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/PostgreSQL)  
-[Node.js](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/Node.js)
 
 **Frontend**
 
