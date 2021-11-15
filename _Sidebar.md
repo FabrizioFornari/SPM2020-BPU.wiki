@@ -12,7 +12,9 @@
 **Frontend**
 
 [Visual Studio Code](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/Visual-Code)  
-[React.js](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/React.js)  
+[React.js](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/React.js)   
+[Redux](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/Redux)  
+[Easy Peasy](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/Easy-Peasy)
 
 **Testing**
 
