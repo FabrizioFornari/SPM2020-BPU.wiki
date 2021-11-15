@@ -1,6 +1,7 @@
 **Home**
 
 [Home](https://github.com/FabrizioFornari/SPM2020-BPU/wiki)
+[Information](https://github.com/FabrizioFornari/SPM2020-BPU/wiki/Information)
 
 **Backend**
 
